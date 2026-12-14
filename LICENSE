@@ -1,0 +1,88 @@
+Business Source License 1.1
+
+Licensor: With ADI, Inc. (withadi.dev)
+Licensed Work: ADI Family — the ADI platform monorepo (adi-family/mono)
+The Licensed Work is (c) 2026 With ADI, Inc.
+
+Use Limitation:
+
+You may not use the Licensed Work for a Commercial Purpose without a
+separate commercial license from the Licensor.
+
+"Commercial Purpose" means use of the Licensed Work in any manner that
+is primarily intended for or directed toward commercial advantage or
+monetary compensation by any business or organization, whatever its
+annual revenue or number of employees.
+
+Grant of Rights:
+
+Subject to the Use Limitation above, the Licensor grants you a
+non-exclusive, worldwide, royalty-free license to:
+
+1. Use the Licensed Work for personal, educational, research, and
+   non-commercial purposes
+2. View, study, and modify the source code for the above permitted
+   uses, or as set out under Commercial License Holders below
+3. Create derivative works for the above permitted uses, or as set out
+   under Commercial License Holders below
+
+Commercial License Holders:
+
+A business or organization holding a valid commercial license from the
+Licensor may, for its own internal use on the instances that license
+covers, modify the Licensed Work and create derivative works of it,
+including adding functionality and disabling or removing features it
+does not need or must exclude for security or compliance reasons.
+
+Such modified versions remain subject to the Restrictions below: they
+may not be distributed, sublicensed or sold, bundled into a product
+sold to others, run as a service for other companies, or used to
+create a competing product, and no copyright notice, license terms or
+attribution in them may be removed or altered.
+
+Restrictions:
+
+1. You may NOT do any of the following without a separate written
+   license from the Licensor:
+   a. distribute, sublicense, or sell copies of the Licensed Work, or
+      of any fork or derivative work of it;
+   b. resell licenses to the Licensed Work, or act as a reseller,
+      distributor or partner for it;
+   c. bundle or embed the Licensed Work in a product or service that
+      you sell;
+   d. run the Licensed Work as a service for other companies.
+   A separate commercial or reseller license covering any of these is
+   available from the Licensor; see Contact below.
+   A license covers one company only: making the Licensed Work
+   available to another company does not extend your license to that
+   company.
+2. You may NOT use the Licensed Work to create a competing product or
+   service
+3. You may NOT remove or alter any copyright notices, license terms,
+   or attribution in the Licensed Work
+4. A business or organization of any size may NOT use this software
+   for a Commercial Purpose without a commercial license
+
+Startup Program:
+
+The Licensor may, on request and at its sole discretion, grant a
+startup a license under the ADI Startup Program, on terms it sets case
+by case.
+
+No Warranty:
+
+THE LICENSED WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE LICENSED WORK OR THE
+USE OR OTHER DEALINGS IN THE LICENSED WORK.
+
+Contact:
+
+For commercial licensing inquiries, contact: sales@withadi.dev
+
+---
+
+SPDX-License-Identifier: BSL-1.1

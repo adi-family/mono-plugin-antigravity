@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "adi",
+  "displayName": "ADI",
+  "version": "1.0.0",
+  "description": "Manage self-hosted ADI agents, Hive services (*.adi), tasks, workflows, knowledge bases, and fleet nodes from Antigravity.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check the status of my ADI platform services and Hive routes",
+    "List my ADI agents, recent runs, and any pending questions",
+    "Add a new Hive service to .adi/hive.yaml with a leased port and .adi domain"
+  ],
+  "author": {
+    "name": "With ADI, Inc.",
+    "url": "https://withadi.dev"
+  },
+  "homepage": "https://withadi.dev",
+  "repository": "https://github.com/adi-family/mono-plugin-antigravity",
+  "license": "BUSL-1.1",
+  "keywords": [
+    "adi",
+    "agents",
+    "self-hosted",
+    "hive",
+    "workflows",
+    "tasks",
+    "knowledge",
+    "mesh",
+    "devtools"
+  ]
+}
