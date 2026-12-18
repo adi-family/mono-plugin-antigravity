@@ -20,7 +20,10 @@ Scoped globally, per-project, or per-agent:
 adi-mono knowledge bases
 adi-mono knowledge list --help
 adi-mono knowledge search "<query>"         # searches all readable bases unless --base is set
-adi-mono knowledge get <id> --json
+adi-mono knowledge similar <base> <id>      # notes closest to one note by stored embeddings
+adi-mono knowledge pairs --min-score 0.55   # scan pairwise similarity / near-duplicates
+adi-mono knowledge clusters --min-score 0.55 # semantic clusters and 2D PCA similarity map (alias: map)
+adi-mono knowledge get <base> <id> --json
 
 # Add a note via --body or stdin
 cat notes.md | adi-mono knowledge add --base <base> -t "Title"
